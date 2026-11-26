@@ -67,6 +67,21 @@ const education = [{
 					}
 ];
 
+const awards = [{
+					name: "Year 2 School Prize for Distinguished Performance",
+					relatedTo:"University of East Anglia",
+					date: new Date(2026, 10),
+					link: "https://lnkd.in/p/egnsf2WT",
+					giverLink: "https://www.uea.ac.uk/"
+				},{
+					name: "Year 1 School Prize for Distinguished Performance",
+					relatedTo:"University of East Anglia",
+					date: new Date(2026, 7),
+					link: "https://lnkd.in/p/eMqFbVVG",
+					giverLink: "https://www.uea.ac.uk/"
+				},
+				];
+
 const skills: string[] = [];
 education.forEach((experience) => {
 	var skill = experience.skills;
@@ -112,6 +127,16 @@ education.forEach((experience) => {
 				<h2>MY TECH SKILLS</h2>
 				<ul id="skills">
 					{skills.map((skill) => <li class="skill">{skill}</li>)}
+				</ul>
+
+				<h2>AWARDS</h2>
+				<ul id="awards">
+					{awards.map((award) => 
+							<div>
+								<h4><a href={award.link}>{award.name}</a></h4>
+								<h3><a href={award.giverLink}>{award.relatedTo}</a></h3>
+								<p>{award.date}</p>
+							</div>)}
 				</ul>
 				
 				<h2>EDUCATION</h2>
