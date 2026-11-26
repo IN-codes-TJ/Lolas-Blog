@@ -70,13 +70,13 @@ const education = [{
 const awards = [{
 					name: "Year 2 School Prize for Distinguished Performance",
 					relatedTo:"University of East Anglia",
-					date: new Date(2026, 10),
+					date: "10/2026",
 					link: "https://lnkd.in/p/egnsf2WT",
 					giverLink: "https://www.uea.ac.uk/"
 				},{
 					name: "Year 1 School Prize for Distinguished Performance",
 					relatedTo:"University of East Anglia",
-					date: new Date(2026, 7),
+					date: "07/2026",
 					link: "https://lnkd.in/p/eMqFbVVG",
 					giverLink: "https://www.uea.ac.uk/"
 				},
@@ -133,8 +133,8 @@ education.forEach((experience) => {
 				<ul id="awards">
 					{awards.map((award) => 
 							<div>
-								<h4><a href={award.link}>{award.name}</a></h4>
-								<h3><a href={award.giverLink}>{award.relatedTo}</a></h3>
+								<h3><a href={award.link}>{award.name}</a></h3>
+								<h4><a href={award.giverLink}>{award.relatedTo}</a></h4>
 								<p>{award.date}</p>
 							</div>)}
 				</ul>
